@@ -1,0 +1,13 @@
+{
+  "source_url": "https://fake-api-vycpfa6oca-uc.a.run.app/sales?date=2022-08-09&page=5",
+  "fetched_at_utc": "2025-11-11T08:05:45Z",
+  "schema": "raw",
+  "date": "2022-08-09",
+  "pages_saved": 4,
+  "files": [
+    "C:\\Users\\Andriy.Bespalyy\\Desktop\\gen_AI\\project\\data\\raw\\sales\\2022-08-09\\sales_2022-08-09_1.json",
+    "C:\\Users\\Andriy.Bespalyy\\Desktop\\gen_AI\\project\\data\\raw\\sales\\2022-08-09\\sales_2022-08-09_2.json",
+    "C:\\Users\\Andriy.Bespalyy\\Desktop\\gen_AI\\project\\data\\raw\\sales\\2022-08-09\\sales_2022-08-09_3.json",
+    "C:\\Users\\Andriy.Bespalyy\\Desktop\\gen_AI\\project\\data\\raw\\sales\\2022-08-09\\sales_2022-08-09_4.json"
+  ]
+}
